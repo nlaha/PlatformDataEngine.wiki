@@ -117,3 +117,18 @@ This is a game object definition, when this is loaded, a single instance of Game
   ]
 }
 ```
+
+### Component Properties
+
+You'll notice a properties object defined for each component in the game object definition. This is a system that lets you very easily add configurable values to your component classes.
+
+These config values are loaded at game start for each game object definition, but not for each instance (the instance properties are copied from the definition using the `copy()` function.
+
+An example of loading properties for a component (reference the game object definition above):
+```cpp
+void RocketLauncher::loadDefinition(nlohmann::json object)
+{
+	this->m_rocketCooldown = object.at("cooldown");
+	this->m_velocity = object.at("velocity");
+}
+```
