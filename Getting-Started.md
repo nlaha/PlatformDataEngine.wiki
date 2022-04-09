@@ -25,11 +25,17 @@ However, if you're too lazy for that, `shared_ptr` is basically a class wrapped 
 
 Everything (with the exception of the tile map world) in the game is defined as a "Game Object" class. This class should not have any derived classes and is a generic class that can be used for many different types of object.
 
+![image](https://user-images.githubusercontent.com/10292944/162551972-710311b8-b63f-4ce7-a021-b0c3c4d62730.png)
+
 Game objects inherit the transform and drawable base classes. To add functionality to game objects, you can add components to them. Each game object contains a map structure that contains shared pointers to components.
+
+![image](https://user-images.githubusercontent.com/10292944/162552063-83975304-3808-45ad-b978-065edfc0f72b.png)
 
 Game objects can also have child game object, this simply means that the child game object will match the transform of it's parent. An example is adding a wheel to a car, the wheel moves along with the car but the wheel can also rotate and move independently relative to the movement of the car.
 
 Game objects can be defined in JSON files located at `game/gameObjects`, these JSON files tell the engine which components to add to each game object. However, you can't define new components using JSON, they must be created as new C++ classes derived from Component. These game objects can be instantiated at runtime.
+
+![image](https://user-images.githubusercontent.com/10292944/162552153-d377f59c-60e0-47ba-b9bd-c64aa698f3ed.png)
 
 ### So to review...
 
