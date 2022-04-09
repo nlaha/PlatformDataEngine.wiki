@@ -6,3 +6,4 @@ Tilesets are also defined within tiled and collisions for tilesets can be edited
 
 ### Spritesheets (for GameObjects)
 
+Sprites and sprite sheets are stored as images but can also have an optional Aesprite generated JSON file for defining sprite sheet sprites and animations. It makes for very easy editing of animated sprites. Since everything is packed into sprite sheets, it's also very fast.
