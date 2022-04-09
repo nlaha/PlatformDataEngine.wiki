@@ -14,6 +14,13 @@ If this doesn't work for some reason, install these using vcpkg:
 
 - spdlog
 
+## Smart Pointers
+
+In modern C++, it's best to use smart pointers, I suggest reading up on them in detail at the following page:
+https://www.geeksforgeeks.org/smart-pointers-cpp/
+
+However, if you're too lazy for that, `shared_ptr` is basically a class wrapped around a pointer and when that object isn't being referenced by anything anymore it automatically calls `delete` on the internal pointer.
+
 ## Game Engine Structure
 
 Everything (with the exception of the tile map world) in the game is defined as a "Game Object" class. This class should not have any derived classes and is a generic class that can be used for many different types of object.
